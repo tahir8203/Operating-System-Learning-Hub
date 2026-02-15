@@ -1,0 +1,130 @@
+.deadlock-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.deadlock-hero {
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #0e3a63, #1e6ba6 55%, #4f8fba);
+  color: #f6fbff;
+  box-shadow: 0 10px 26px rgba(15, 49, 77, 0.25);
+}
+
+.deadlock-chip {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.deadlock-hero h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.45rem);
+  color: #ffffff;
+}
+
+.deadlock-hero p {
+  margin: 0.75rem 0 0;
+  color: rgba(246, 251, 255, 0.95);
+}
+
+.deadlock-card {
+  background: #ffffff;
+  border: 1px solid #d7e2ef;
+  border-radius: 12px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 6px 18px rgba(20, 57, 90, 0.08);
+}
+
+.deadlock-card h2 {
+  margin: 0 0 0.7rem;
+  color: #11466f;
+}
+
+.deadlock-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #205f8f;
+}
+
+.deadlock-card p {
+  margin: 0.45rem 0 0.6rem;
+}
+
+.deadlock-card ul {
+  margin: 0.35rem 0 0.3rem 1.15rem;
+  padding: 0;
+}
+
+.deadlock-card li + li {
+  margin-top: 0.35rem;
+}
+
+.deadlock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.deadlock-tile {
+  border: 1px solid #cddbeb;
+  border-radius: 10px;
+  padding: 0.8rem;
+  background: linear-gradient(180deg, #f8fcff, #f0f7fd);
+}
+
+.deadlock-tile h3 {
+  margin-top: 0;
+}
+
+.deadlock-card-highlight {
+  border-color: #b9d4ea;
+  background: linear-gradient(180deg, #ffffff, #f4faff);
+}
+
+.deadlock-figure-grid {
+  margin-top: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.deadlock-figure {
+  margin: 0;
+  border: 1px solid #ccdaea;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.deadlock-figure img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #f4f8fc;
+}
+
+.deadlock-figure figcaption {
+  padding: 0.45rem 0.55rem 0.55rem;
+  font-size: 0.84rem;
+  color: #2b4f6e;
+}
+
+@media (max-width: 760px) {
+  .deadlock-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deadlock-figure-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deadlock-card {
+    padding: 1rem;
+  }
+}

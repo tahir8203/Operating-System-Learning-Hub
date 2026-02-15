@@ -1,0 +1,106 @@
+.fa-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.fa-hero {
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #15344f, #2c6289 55%, #62a1c4);
+  color: #f3fbff;
+  box-shadow: 0 10px 24px rgba(21, 52, 79, 0.25);
+}
+
+.fa-chip {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(243, 251, 255, 0.45);
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.78rem;
+}
+
+.fa-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.fa-hero p {
+  margin: 0.75rem 0 0;
+}
+
+.fa-card {
+  background: #ffffff;
+  border: 1px solid #cfe0ec;
+  border-radius: 12px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 6px 16px rgba(25, 63, 92, 0.08);
+}
+
+.fa-card h2 {
+  margin: 0 0 0.65rem;
+  color: #1d5478;
+}
+
+.fa-card h3 {
+  margin: 0.85rem 0 0.45rem;
+  color: #2f6f99;
+}
+
+.fa-card p {
+  margin: 0.35rem 0 0.55rem;
+}
+
+.fa-card ul {
+  margin: 0.3rem 0 0.45rem 1.2rem;
+  padding: 0;
+}
+
+.fa-card li + li {
+  margin-top: 0.3rem;
+}
+
+.fa-note {
+  display: inline-block;
+  background: #eef7fd;
+  border: 1px solid #cfe3f1;
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+  color: #1f5d83;
+}
+
+.fa-card-highlight {
+  border-color: #bdd7e8;
+  background: linear-gradient(180deg, #ffffff, #f3faff);
+}
+
+.fa-table-wrap {
+  overflow-x: auto;
+}
+
+.fa-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 360px;
+}
+
+.fa-table th,
+.fa-table td {
+  border: 1px solid #cfe0ec;
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+}
+
+.fa-table th {
+  background: #edf7fd;
+  color: #1e577b;
+}
+
+@media (max-width: 760px) {
+  .fa-card {
+    padding: 1rem;
+  }
+}

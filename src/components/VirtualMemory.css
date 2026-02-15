@@ -1,0 +1,131 @@
+.vm-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.vm-hero {
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #5b2b16, #91522b 55%, #cc8a49);
+  color: #fff8f2;
+  box-shadow: 0 10px 24px rgba(90, 42, 22, 0.26);
+}
+
+.vm-chip {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(255, 248, 242, 0.45);
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.78rem;
+}
+
+.vm-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 4vw, 2.45rem);
+}
+
+.vm-hero p {
+  margin: 0.75rem 0 0;
+  color: rgba(255, 248, 242, 0.95);
+}
+
+.vm-card {
+  background: #ffffff;
+  border: 1px solid #e4d6cb;
+  border-radius: 12px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 6px 16px rgba(90, 47, 25, 0.08);
+}
+
+.vm-card h2 {
+  margin: 0 0 0.7rem;
+  color: #844929;
+}
+
+.vm-card h3 {
+  margin: 0.9rem 0 0.45rem;
+  color: #a16037;
+}
+
+.vm-card p {
+  margin: 0.35rem 0 0.55rem;
+}
+
+.vm-card ul {
+  margin: 0.3rem 0 0.45rem 1.2rem;
+  padding: 0;
+}
+
+.vm-card li + li {
+  margin-top: 0.3rem;
+}
+
+.vm-figure-grid {
+  margin-top: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.vm-figure {
+  margin: 0.75rem 0 0;
+  border: 1px solid #e2d4ca;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fffcfa;
+}
+
+.vm-figure img {
+  display: block;
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  background: #fbf5f1;
+}
+
+.vm-figure figcaption {
+  padding: 0.45rem 0.6rem 0.55rem;
+  color: #8f5734;
+  font-size: 0.84rem;
+}
+
+.vm-card-highlight {
+  border-color: #d9c2b2;
+  background: linear-gradient(180deg, #ffffff, #fff7f1);
+}
+
+.vm-table-wrap {
+  overflow-x: auto;
+}
+
+.vm-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 360px;
+}
+
+.vm-table th,
+.vm-table td {
+  border: 1px solid #e4d6cb;
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+}
+
+.vm-table th {
+  background: #fcf2eb;
+  color: #7e4829;
+}
+
+@media (max-width: 760px) {
+  .vm-card {
+    padding: 1rem;
+  }
+
+  .vm-figure-grid {
+    grid-template-columns: 1fr;
+  }
+}

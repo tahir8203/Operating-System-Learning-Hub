@@ -1,0 +1,113 @@
+.mcq-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.mcq-hero {
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #113a4d, #1c6480 56%, #49a1bd);
+  color: #f4fdff;
+  box-shadow: 0 10px 24px rgba(15, 58, 77, 0.24);
+}
+
+.mcq-chip {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid rgba(244, 253, 255, 0.44);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.78rem;
+}
+
+.mcq-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.mcq-hero p {
+  margin: 0.7rem 0 0;
+}
+
+.mcq-card {
+  background: #ffffff;
+  border: 1px solid #cedfea;
+  border-radius: 12px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 6px 16px rgba(18, 64, 85, 0.08);
+}
+
+.mcq-card h2 {
+  margin: 0 0 0.8rem;
+  color: #1b5573;
+}
+
+.mcq-list {
+  margin: 0;
+  padding-left: 1.3rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.mcq-item {
+  border: 1px solid #d9e7ef;
+  border-radius: 10px;
+  background: #fbfeff;
+  padding: 0.75rem 0.85rem;
+}
+
+.mcq-question {
+  margin: 0;
+  font-weight: 700;
+  color: #1b3f56;
+}
+
+.mcq-options {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.3rem;
+  color: #274d66;
+}
+
+.mcq-card-highlight {
+  border-color: #bad3e1;
+  background: linear-gradient(180deg, #ffffff, #f3fbff);
+}
+
+.mcq-answers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.mcq-answers li {
+  border: 1px solid #d4e3ed;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 0.35rem 0.5rem;
+  color: #1f4f6a;
+}
+
+@media (max-width: 960px) {
+  .mcq-answers {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .mcq-card {
+    padding: 1rem;
+  }
+
+  .mcq-answers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

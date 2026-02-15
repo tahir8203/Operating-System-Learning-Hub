@@ -1,0 +1,147 @@
+.seg-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.seg-hero {
+  padding: 1.4rem;
+  border-radius: 14px;
+  background: linear-gradient(140deg, #4a2a5f, #7b419b 55%, #b36fae);
+  color: #fcf5ff;
+  box-shadow: 0 10px 24px rgba(74, 42, 95, 0.27);
+}
+
+.seg-chip {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.25rem 0.6rem;
+  border: 1px solid rgba(252, 245, 255, 0.45);
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.78rem;
+}
+
+.seg-hero h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(1.8rem, 4vw, 2.45rem);
+}
+
+.seg-hero p {
+  margin: 0.75rem 0 0;
+  color: rgba(252, 245, 255, 0.95);
+}
+
+.seg-card {
+  background: #ffffff;
+  border: 1px solid #dfd0e7;
+  border-radius: 12px;
+  padding: 1.1rem 1.15rem;
+  box-shadow: 0 6px 16px rgba(81, 46, 99, 0.08);
+}
+
+.seg-card h2 {
+  margin: 0 0 0.7rem;
+  color: #643986;
+}
+
+.seg-card h3 {
+  margin: 0.9rem 0 0.45rem;
+  color: #7b52a2;
+}
+
+.seg-card p {
+  margin: 0.35rem 0 0.55rem;
+}
+
+.seg-card ul {
+  margin: 0.3rem 0 0.45rem 1.2rem;
+  padding: 0;
+}
+
+.seg-card li + li {
+  margin-top: 0.3rem;
+}
+
+.seg-formula {
+  display: inline-block;
+  font-weight: 700;
+  color: #5f3482;
+  background: #f7eefc;
+  border: 1px solid #e4d2f2;
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+}
+
+.seg-table-wrap {
+  overflow-x: auto;
+}
+
+.seg-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 420px;
+}
+
+.seg-table th,
+.seg-table td {
+  border: 1px solid #dfd0e7;
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+}
+
+.seg-table th {
+  background: #f8f1fc;
+  color: #603882;
+}
+
+.seg-figure-grid {
+  margin-top: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.seg-figure {
+  margin: 0;
+  border: 1px solid #decfe7;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fcfbff;
+}
+
+.seg-figure img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: #f8f3fc;
+}
+
+.seg-figure figcaption {
+  padding: 0.45rem 0.6rem 0.55rem;
+  color: #674287;
+  font-size: 0.84rem;
+}
+
+.seg-card-highlight {
+  border-color: #ceb5de;
+  background: linear-gradient(180deg, #ffffff, #faf3ff);
+}
+
+@media (max-width: 900px) {
+  .seg-figure-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .seg-card {
+    padding: 1rem;
+  }
+
+  .seg-figure-grid {
+    grid-template-columns: 1fr;
+  }
+}
